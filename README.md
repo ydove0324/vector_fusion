@@ -1,3 +1,5 @@
+
+
 vector_fusion 论文复现
 
 
@@ -84,10 +86,7 @@ python code/main.py --experiment reinit --seed 147 --semantic_concept "bicycle" 
 * ```--optim_path``` :  多少个矢量图贝塞尔曲线, 越多矢量图越精细, 但速度也越慢, 默认128, 若配置不行, 可以64或32
 
 Optional arguments:
-* ```--prompt_suffix``` : Default: "minimal flat 2d vector. lineal color. trending on artstation"
-
-
-
+* ```--prompt_suffix``` : Default: "minimal flat 2d vector. lineal color. on a white background. trending on artstation"
 
 
 
